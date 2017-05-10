@@ -1,8 +1,6 @@
-   # Overview of a possible implementation
+   # Overview of the implementation
 
-This is an attempt to render how the Metrics Framework could be implemented and used, starting from the user's point of view, then exploring the call stack top-down to observe the key parts of the framework in action. The code samples shown here should not be considered definitive, as they only illustrate one possible (and incomplete) implementation. I'd gladly take any feedback.
-
-The snippets shown are taken from the `metrics-prework` branch of [my fork](https://github.com/Oowekyala/pmd).
+This is an attempt to render how the Metrics Framework could be implemented and used, starting from the user's point of view, then exploring the call stack top-down to observe the key parts of the framework in action. 
 
 ## Sample use in a rule
 
